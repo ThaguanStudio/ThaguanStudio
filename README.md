@@ -1,3 +1,13 @@
+# 🌌 Thaguan Studio — Founder-led, built in Puerto Rico
+
+**EN:** Founded by **Mei Ling Ortiz Casanova**, Founder of Thaguan Studio. We build games, creative tools, and digital products with faith, craft, and imagination — no hype, just work shipped with care. **GitHub Developer Program Member** (verified on this account).
+
+**ES:** Fundado por **Mei Ling Ortiz Casanova**, Fundadora de Thaguan Studio. Creamos juegos, herramientas creativas y productos digitales con fe, oficio e imaginación — sin hype, solo trabajo hecho con cuidado. **Miembro del GitHub Developer Program** (verificado en esta cuenta).
+
+🌐 [thaguanstudio.com](https://thaguanstudio.com/)
+
+---
+
 ## Hi there 👋
 
 ## 🌌 Thaguan Studio
